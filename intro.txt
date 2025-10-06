@@ -1,0 +1,19 @@
+Hi, Here Java Rewind
+
+Learn about JSHELL is Read -Eval - Print - Loop it was introduced in java 9,
+it was used to run java code interactively with interaction of full class or method.
+
+How Java Works
+
+Programmer -> JAVA CODE -> COMPILER -> BYTECODE -> JVM
+
+JVM SUBSET OF JRE JRE is used to 
+
+| Component | Purpose                              |
+| --------- | ------------------------------------ |
+| **JDK**   | To **develop and run** Java programs |
+| **JRE**   | To **run** Java programs             |
+| **JVM**   | To **execute** bytecode              |
+
+
+extension of byte code is .class
